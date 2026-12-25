@@ -11,3 +11,6 @@ Daily request clearing is configured for 23:59 Macau; group settings and catalog
 Menu choices are preferences to confirm with the chosen store, not a verified live regional menu or price list. Source references: [Hong Kong drinks](https://www.starbucks.com.hk/en/catalog/category/view/s/drinks/id/70/), [coffees](https://www.starbucks.com.hk/en/catalog/category/view/s/coffees/id/74/), and [customization FAQ](https://www.starbucks.com.hk/questions-about-mobile-order-to-table). Names were researched on 2026-10-03; Macau availability and detailed option matrices remain unverified.
 
 QR generation uses qrcode-generator; see QR-LICENSE.txt. Real iOS/Safari and multiple physical devices require a final user check.
+
+### Interface refresh (review branch)
+Participant checklist now shows name, drink and review readiness; organizer distribution filters have counted status categories. This is frontend-only and does not change production Worker configuration, access, requests, estimates, prices or retention. Browser QA uses intercepted synthetic responses only.
