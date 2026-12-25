@@ -6,3 +6,22 @@ main{max-width:920px}h1{font-size:clamp(30px,4vw,44px);margin:12px 0}.lead{margi
 @media(max-width:370px){.specs{grid-template-columns:1fr}.desk-tabs button{font-size:12px}.customization .row{grid-template-columns:1fr 1fr}}
 
 .distribution-count{font-size:18px;font-weight:700;background:#e6ecdf;padding:12px;border-radius:8px}.distribution-filter{display:grid;grid-template-columns:1fr auto;column-gap:8px;align-items:end}.distribution-filter label{grid-column:1/-1}.distribution-filter button{font-size:13px;padding:12px;white-space:nowrap}.filter-count{margin:14px 0 0}.filter-empty{padding:16px;background:#f0f2e9;border-radius:8px}.distribution-list .person h3{font-size:19px}
+
+/* v1.1 clearer participant steps and organizer status filters. */
+header{padding-block:15px}
+main{margin-top:24px}
+.request-progress{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.request-step{display:flex;align-items:center;gap:7px;background:#fffef8;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;font-weight:650;color:#66796d}
+.request-step b{background:#e9ede1;display:grid;place-items:center;width:25px;height:25px;flex:0 0 25px;border-radius:50%;font-size:13px}
+.request-step.complete{color:#205a42;background:#e3ecdb}
+.request-step.complete b{color:white;background:#205a42}
+.review{border-color:#c6d6c3}
+.review .cup-total{font-size:23px;font-weight:750}
+.review>button:not(.quiet){width:100%}
+.distribution-status{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}
+.distribution-status button{font-size:13px;padding:10px 8px;min-height:46px}
+.distribution-list .person{padding:13px 10px;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#fffef8}
+.distribution-list .person.cancelled{background:#f2efe9}
+@media(min-width:801px){.review{position:sticky;top:16px}}
+@media(max-width:650px){.request-step{font-size:11px;padding:7px;gap:5px}.request-step b{width:22px;height:22px;flex-basis:22px}.distribution-status{grid-template-columns:repeat(2,minmax(0,1fr))}.distribution-list .person{padding:12px}}
+@media print{.request-progress,.distribution-status{display:none!important}}
